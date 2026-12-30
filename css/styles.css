@@ -1,5 +1,5 @@
 body {
-    background: #270d36;
+    background: #100618;
     color: #eee;
     font-family:monospace;
     font-size: 62.5%
@@ -15,12 +15,30 @@ body {
     padding-bottom: 16px;
     padding-right: 32px;
     padding-left: 32px;
+    border-style: groove;
+    border-color:#3c1852;
+    border-width: 10px;
 }
 
 header {
     text-align:center;
-    font-size: 1.6rem;
-    padding-bottom: 16px;
+    font-size: 0.8rem;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    background-color: #270d36;
+    margin-bottom: 8px;
+    color:#777;
+}
+
+header p {
+    margin-left: 2px;
+    margin-right: 2px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    /*display: block;*/
 }
 
 main {
@@ -48,13 +66,15 @@ nav {
 
 .navbar li {
     float:left;
+    border-style: outset;
+    border-color:#270d37;
 }
 
 .navbar li a {
     display: block;
     color: white;
     text-align: center;
-    padding: 14px 48px;
+    padding: 14px 16px;
     text-decoration: none;
 }
 
